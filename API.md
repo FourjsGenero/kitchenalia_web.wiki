@@ -4,7 +4,7 @@
 
 This page contains a description of the API's included in the Kitchenalia Genero Mobile demo.
 
-All APIs are of the form <ip-address>/ws/r/kitchenalia/<method-name>?<arguments>
+All APIs are of the form <ip-address>/ws/r/kitchenalia/_method-name_?_arguments_
 
 Unless stated otherwise, the method used is GET and the data is returned in JSON format.
 
