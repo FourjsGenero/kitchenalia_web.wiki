@@ -23,10 +23,10 @@ and N is the number of fields in the row returned.
 ### get_customer
 
 #### Description
-Returns one or more rows
+Returns all the rows from the customer table
 
 #### Arguments
-TODO: Replace with arguments used for each API
+No arguments
 
 #### Sample
 
@@ -35,90 +35,95 @@ TODO: Replace with arguments used for each API
 ### get_group_analysis
 
 #### Description
-TODO: Replace with description for API
+Returns total sales grouped by product group
 
 #### Arguments
-TODO: Replace with arguments used for each API
+cu_code=_value_ Fitlter values by specified customer code 
+
 
 #### Sample
 
 ### get_time_analysis
 
 #### Description
-TODO: Replace with description for API
+Returns number of sales lines,and total sales value grouped by year and month
 
 #### Arguments
-TODO: Replace with arguments used for each API
+cu_code=_value_ Filter values by specified customer code
+pr_code=_value_ Filter valuus by specified product code
+pg_code=_value_ Filter values by specified product group
 
 #### Sample
 
 ### get_time_group_analysis
 
 #### Description
-TODO: Replace with description for API
+Return total sales values grouped by year, month, product group code
 
 #### Arguments
-TODO: Replace with arguments used for each API
+cu_code=_value_ Filter by customer code
+su_code=_value_ Filter by supplier code
 
 #### Sample
         
 ### get_order
 
 #### Description
-TODO: Replace with description for API
+Return sales order information for a particular order
 
 #### Arguments
-TODO: Replace with arguments used for each API
+oh_code=_value_ Filter by order code
 
 #### Sample
 
 ### get_product
 
 #### Description
-TODO: Replace with description for API
+Return product information
 
 #### Arguments
-TODO: Replace with arguments used for each API
+pg_code=_value_ Filter by product group code
 
 #### Sample
 
 ### get_product_group
 
 #### Description
-TODO: Replace with description for API
+Return all product group information
 
 #### Arguments
-TODO: Replace with arguments used for each API
+-
 
 #### Sample        
 
 ### get_product_image
 
 #### Description
-TODO: Replace with description for API
+Return product image details
 
 #### Arguments
-TODO: Replace with arguments used for each API
+pg_code=_value_ Filter values by product group code
+pr_code=_value_ Filter values by product code
 
 #### Sample
 
 ### get_product_image_file
 
 #### Description
-TODO: Replace with description for API
+Returns the product image file for a specified filename
 
 #### Arguments
-TODO: Replace with arguments used for each API
+filename=_value_ Return this filename
 
 #### Sample
 
 ### get_supplier
 
 #### Description
-TODO: Replace with description for API
+Return all the supplier detail
 
 #### Arguments
-TODO: Replace with arguments used for each API
+-
 
 #### Sample
 
@@ -127,20 +132,22 @@ TODO: Replace with arguments used for each API
 ### phone_home
 
 #### Description
-TODO: Replace with description for API
+Writes a record of what device has checked in with the web service and where the device is located
 
 #### Arguments
-TODO: Replace with arguments used for each API
+device_id=_value_ Pass the device id of the device that has accessed the web service
+lat=_value_ Pass the latitude of the device that is accessing the web service
+lon=_value_ Pass the longitude of the device that is accessing the web service
 
 #### Sample
 
 ### register_device
 
 #### Description
-TODO: Replace with description for API
+Registers the device with the web services. 
 
 #### Arguments
-TODO: Replace with arguments used for each API
+device_id=_value_ Pass the device ID of the device
 
 #### Sample
 
@@ -149,7 +156,7 @@ TODO: Replace with arguments used for each API
 POST
 
 #### Description
-TODO: Replace with description for API
+Inserts a new customer into the database
 
 #### Arguments
 TODO: Replace with arguments used for each API
@@ -161,7 +168,7 @@ TODO: Replace with arguments used for each API
 POST
 
 #### Description
-TODO: Replace with description for API
+Inserts a new order into the database
 
 #### Arguments
 TODO: Replace with arguments used for each API
