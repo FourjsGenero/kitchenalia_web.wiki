@@ -23,7 +23,7 @@ and N is the number of fields in the row returned.
 ### get_customer
 
 #### Description
-TODO: Replace with description for API
+Returns one or more rows
 
 #### Arguments
 TODO: Replace with arguments used for each API
